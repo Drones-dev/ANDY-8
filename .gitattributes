@@ -154,3 +154,4 @@
 *.jpeg               -filter -diff -merge -text
 public/documents/*.pdf  -filter -diff -merge -text
 public/documents/*.pptx -filter -diff -merge -text
+public/documents/andy8/*.pdf -filter -diff -merge -text

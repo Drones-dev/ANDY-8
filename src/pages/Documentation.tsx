@@ -84,7 +84,7 @@ const docs: Doc[] = [
     href: `${DOCUMENT_BASE}andy8-prototype-presentation.pdf`,
   },
   {
-    title: "Gad Selection",
+    title: "Project Selection",
     desc: "Project selection document covering the ANDY-8 distributed mesh telemetry topic and rationale.",
     type: "PDF",
     updated: "Dec 7, 2026",
