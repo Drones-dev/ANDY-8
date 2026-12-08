@@ -12,6 +12,7 @@ type Doc = {
 };
 
 const REPOSITORY_URL = "https://github.com/Drones-dev/ANDY-8";
+const DOCUMENT_BASE = `${import.meta.env.BASE_URL}documents/andy8/`;
 
 const docs: Doc[] = [
   // Planning
@@ -19,133 +20,77 @@ const docs: Doc[] = [
     title: "Project Plan",
     desc: "Scope, schedule, resource allocation and team responsibilities for the full project lifecycle.",
     type: "PDF",
-    updated: "Sep 12, 2026",
+    updated: "Dec 7, 2026",
     category: "Planning",
-    size: "420 KB",
+    size: "370 KB",
+    href: `${DOCUMENT_BASE}andy8-project-plan.pdf`,
   },
   {
     title: "Gantt Chart",
     desc: "Visual schedule covering all phases from September through December 2026.",
-    type: "XLSX",
-    updated: "Sep 10, 2026",
+    type: "PDF",
+    updated: "Dec 7, 2026",
     category: "Planning",
-    size: "88 KB",
+    size: "226 KB",
+    href: `${DOCUMENT_BASE}andy8-project-plan-gantt.pdf`,
   },
   {
     title: "Requirements Baseline",
     desc: "Functional and non-functional requirements with acceptance criteria and traceability matrix.",
     type: "PDF",
-    updated: "Sep 20, 2026",
+    updated: "Dec 7, 2026",
     category: "Planning",
-    size: "610 KB",
+    size: "402 KB",
+    href: `${DOCUMENT_BASE}andy8-mesh-requirements.pdf`,
   },
-  {
-    title: "Risk Register",
-    desc: "Identified risks with probability, impact ratings and mitigation strategies.",
-    type: "XLSX",
-    updated: "Sep 14, 2026",
-    category: "Planning",
-    size: "72 KB",
-  },
-
   // Engineering
   {
     title: "System Architecture",
     desc: "Network topology, component interfaces, message flows and technology stack documentation.",
     type: "PDF",
-    updated: "Sep 22, 2026",
+    updated: "Dec 7, 2026",
     category: "Engineering",
-    size: "1.2 MB",
+    size: "299 KB",
+    href: `${DOCUMENT_BASE}andy8-mesh-design.pdf`,
   },
   {
-    title: "Hardware Inventory",
-    desc: "Full bill of materials, part numbers, quantities, costs and procurement status.",
-    type: "XLSX",
-    updated: "Sep 18, 2026",
-    category: "Engineering",
-    size: "95 KB",
-  },
-  {
-    title: "Message Protocol Spec",
-    desc: "Mesh packet fields, CRC validation, TTL handling, duplicate prevention, heartbeat records and route state.",
+    title: "Development Document",
+    desc: "Development record covering the ANDY-8 RED mesh telemetry project, team roles and implementation work.",
     type: "PDF",
-    updated: "Sep 24, 2026",
+    updated: "Dec 7, 2026",
     category: "Engineering",
-    size: "340 KB",
-  },
-  {
-    title: "Configuration Guide",
-    desc: "ESP32-S3 and SX1262 setup, PX4 UART4 telemetry wiring, node identity, radio parameters and ground-station startup.",
-    type: "PDF",
-    updated: "Oct 5, 2026",
-    category: "Engineering",
-    size: "280 KB",
+    size: "348 KB",
+    href: `${DOCUMENT_BASE}andy8-development-document.pdf`,
   },
 
   // Testing
   {
-    title: "Test Plan",
-    desc: "Six-stage testing strategy with entry/exit criteria, pass/fail definitions and evidence requirements.",
+    title: "System Test Plan and Report",
+    desc: "System test planning and reporting material for the distributed mesh telemetry project.",
     type: "PDF",
-    updated: "Oct 1, 2026",
+    updated: "Dec 7, 2026",
     category: "Testing",
-    size: "390 KB",
+    size: "517 KB",
+    href: `${DOCUMENT_BASE}andy8-stp-str.pdf`,
   },
-  {
-    title: "Trial Results",
-    desc: "Reserved for measured physical-trial results. The dashboard currently contains clearly labeled simulation runs only.",
-    type: "XLSX",
-    updated: "Nov 14, 2026",
-    category: "Testing",
-    size: "210 KB",
-  },
-  {
-    title: "Safety Checklist",
-    desc: "Pre-flight, in-flight and post-flight safety checklist completed for each physical test session.",
-    type: "PDF",
-    updated: "Nov 14, 2026",
-    category: "Testing",
-    size: "95 KB",
-  },
-  {
-    title: "Defect Log",
-    desc: "Known defects with severity, reproduction steps, assigned engineer and resolution status.",
-    type: "XLSX",
-    updated: "Nov 13, 2026",
-    category: "Testing",
-    size: "68 KB",
-  },
-
   // Final Delivery
   {
-    title: "Final Report",
-    desc: "Comprehensive project report covering design, implementation, testing and conclusions.",
+    title: "Prototype Presentation",
+    desc: "November prototype deck covering the mesh concept, implementation, verified results and next steps.",
     type: "PDF",
     updated: "Dec 7, 2026",
-    category: "Final Delivery",
-    size: "1.1 MB",
-    href: `${import.meta.env.BASE_URL}documents/ANDY8-RED-MeshTelemetry-FinalReport.pdf`,
-    external: true,
-  },
-  {
-    title: "Final Presentation",
-    desc: "Final presentation slides covering the hardware build, mesh commands, field testing, lessons learned and future work.",
-    type: "PDF",
-    updated: "Dec 7, 2026",
-    category: "Final Delivery",
-    size: "1.1 MB",
-    href: `${import.meta.env.BASE_URL}documents/ANDY8-RED-MeshTelemetry-FinalPresentation.pdf`,
-    external: true,
-  },
-  {
-    title: "Prototype Presentation PDF",
-    desc: "Portable PDF export of the November prototype presentation.",
-    type: "PDF",
-    updated: "Nov 10, 2026",
     category: "Final Delivery",
     size: "1.4 MB",
-    href: `${import.meta.env.BASE_URL}documents/ANDY8_Mesh_Telemetry_Deck.pdf`,
-    external: true,
+    href: `${DOCUMENT_BASE}andy8-prototype-presentation.pdf`,
+  },
+  {
+    title: "Gad Selection",
+    desc: "Project selection document covering the ANDY-8 distributed mesh telemetry topic and rationale.",
+    type: "PDF",
+    updated: "Dec 7, 2026",
+    category: "Final Delivery",
+    size: "147 KB",
+    href: `${DOCUMENT_BASE}andy8-gad-selection.pdf`,
   },
   {
     title: "C-Day 2026 Research Poster",
@@ -158,8 +103,8 @@ const docs: Doc[] = [
     external: true,
   },
   {
-    title: "Final Presentation Video",
-    desc: "Narrated final presentation covering our development approach, SDLC and a project demo.",
+    title: "Final Project Presentation Video",
+    desc: "Final narrated presentation covering the project development approach and working demonstration.",
     type: "VIDEO",
     updated: "Dec 7, 2026",
     category: "Final Delivery",
@@ -188,10 +133,7 @@ const catColors: Record<string, string> = {
 
 const typeColors: Record<string, string> = {
   PDF: "#EF4444",
-  XLSX: "#22C55E",
-  PPTX: "#F59E0B",
-  MP4: "#A855F7",
-  VIDEO: "#A855F7",
+  VIDEO: "#EF4444",
   REPO: "#2491FF",
 };
 
@@ -233,8 +175,7 @@ export default function Documentation({ navOffset }: { navOffset: string }) {
             Planning, engineering, testing and final delivery documents — CS 4850 · Fall 2026
           </p>
           <p className="text-xs mt-3 max-w-3xl" style={{ color: "#7F93AA" }}>
-            The prototype presentation and source repository are available now. Remaining cards form the verified
-            delivery checklist and will activate after upload.
+            The source documents, PDF exports, repository and final presentation video are available below.
           </p>
         </div>
 
